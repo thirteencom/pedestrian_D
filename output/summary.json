@@ -1,0 +1,32 @@
+{
+  "frames": 344,
+  "completed": false,
+  "source_fps": 10.0,
+  "revision": "reid-small-person-v6",
+  "detector": "YOLO11s full frame + one top-right detail crop at 640",
+  "tentative_ids_consume_numbers": false,
+  "tracker": "AppearanceTracker (BoT-SORT + OSNet MSMT17)",
+  "track_buffer_frames": 80,
+  "boundary_memory_frames": 200,
+  "boundary_memory_appearance": 0.42,
+  "boundary_memory_spatial_limit": 2.5,
+  "clothing_limit": 0.5,
+  "appearance_limit": 0.45,
+  "spatial_limit": 1.5,
+  "line_a": [
+    380,
+    130
+  ],
+  "line_b": [
+    380,
+    340
+  ],
+  "deadband_pixels": 5,
+  "cooldown_frames": 10,
+  "max_gap_frames": 5,
+  "in_left_to_right": 4,
+  "out_right_to_left": 6,
+  "total_track_ids": 9,
+  "heat_max": 87.0,
+  "note": "Track IDs are not verified unique people. No detections means no drawing or counting. Human review still needed."
+}

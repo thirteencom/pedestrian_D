@@ -1,0 +1,12 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "c:\\Users\\Administrator\\Desktop\\pedestrian_D\\.venv\\Scripts\\python.exe",
+  "opencv": "4.13.0",
+  "tracker": "BoT-SORT with OSNet and occlusion-aware association",
+  "timing_scope": "Detector + ReID + association + counting + heat; excludes drawing and video IO",
+  "numpy": "2.5.5",
+  "torch": "2.15.0",
+  "ultralytics": "8.4.226",
+  "lap": "0.5.14",
+  "onnxruntime": "1.26.0"
+}

@@ -1,0 +1,8 @@
+# GUI-enabled OpenCV is needed for --show.
+opencv-python==4.13.0.92
+numpy>=1.26,<3
+torch>=2.2
+torchvision>=0.17
+ultralytics==8.4.226
+onnxruntime>=1.18,<2
+lap>=0.5

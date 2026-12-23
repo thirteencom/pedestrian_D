@@ -1,0 +1,23 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.terminal.activateEnvironment": true,
+
+  // .venv 是标准 venv 且 include-system-site-packages = true：
+  // 运行时从全局 Python312 继承 torch / ultralytics / onnxruntime / lap，
+  // 但 Pylance 只扫 .venv/Lib/site-packages，所以把全局目录补进分析路径。
+  // 等以后网络允许真正 pip install -r requirements.txt 进 .venv 后，可删除这一行。
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}",
+    "C:/Users/Administrator/AppData/Local/Programs/Python/Python312/Lib/site-packages"
+  ],
+
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "warning"
+  },
+
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "files.encoding": "utf8",
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}

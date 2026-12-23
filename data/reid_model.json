@@ -1,0 +1,13 @@
+{
+  "name": "OSNet x0.25 MSMT17 person re-identification ONNX",
+  "repository": "anriha/osnet_x0_25_msmt17",
+  "upstream": "https://github.com/KaiyangZhou/deep-person-reid",
+  "download": "https://huggingface.co/anriha/osnet_x0_25_msmt17/resolve/main/osnet_x0_25_msmt17.onnx",
+  "mirror_used": "https://hf-mirror.com/anriha/osnet_x0_25_msmt17/resolve/main/osnet_x0_25_msmt17.onnx",
+  "sha256": "e78604f4ccda49b8f41cd0f8f7303800ce75d2361895ebb0729513c1bf53d277",
+  "input": "float32 RGB ImageNet normalized, NCHW [16,3,256,128]; unused batch slots zero padded",
+  "output": "[16,512] L2-normalized by application",
+  "size_bytes": 907169,
+  "model_repository_license_tag": "mit",
+  "note": "Third-party exported pretrained weights, checksum verified against repository LFS metadata."
+}

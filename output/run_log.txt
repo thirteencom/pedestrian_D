@@ -1,0 +1,9 @@
+Processed 100 frames; active persons=7
+Processed 200 frames; active persons=7
+Processed 300 frames; active persons=6
+Processed 400 frames; active persons=3
+Processed 500 frames; active persons=4
+Processed 600 frames; active persons=6
+Processed 700 frames; active persons=8
+[track] 帧数=795  平均人数=5.98  算法平均耗时=288.7ms  Processing FPS=3.5  -> C:\Users\Administrator\Desktop\pedestrian_D\output\stats.csv
+[track] IN(左->右)=11 OUT(右->左)=14 累计轨迹 ID=12
